@@ -36,6 +36,10 @@ select {
   background-color: #f8fbff;
 }
 
+.bg-ink {
+  background-color: #0f172a;
+}
+
 .text-ink {
   color: #0f172a;
 }
